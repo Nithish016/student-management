@@ -1,4 +1,4 @@
-# EduManage — Student Management System (MERN Stack)
+# EduManage — Student Management System 
 
 EduManage is a full-stack College ERP and Student Management System built with **MongoDB, Express.js, React (Vite), and Node.js**, styled with **Tailwind CSS** and **Shadcn UI** primitives. It implements secure JWT authentication and role-based access control (RBAC) across **Admin**, **Faculty**, and **Student** portals.
 
@@ -161,3 +161,5 @@ This runs all four integration suites:
 - `testPeople.js` — Student & Faculty CRUD, unique IDs, profiles, search/sort/pagination, subject assignment
 - `testAcademics.js` — Attendance bulk mark/update/reports, exams, bulk marks, grade calculation, publishing & analytics
 - `testApi.js` — Full REST CRUD across departments, courses, subjects, fee structures, receipts, notifications, validation/404 handling, and institutional reports
+  ## 👤 Author & Credits
+- **Developed by**: **Gubba Nithish** ❤️
